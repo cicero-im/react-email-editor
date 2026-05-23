@@ -12,7 +12,7 @@
     "react-app-polyfill": "^1.0.0",
     "react-dom": "^18.2.0",
     "react-is": "^18.2.0",
-    "react-router-dom": "^6.8.0",
+    "react-router-dom": "^6.30.3",
     "styled-components": "^5.3.6"
   },
   "alias": {
@@ -23,7 +23,7 @@
   "devDependencies": {
     "@types/react": "^16.9.11",
     "@types/react-dom": "^16.8.4",
-    "parcel": "1.12.3",
+    "parcel": "2.16.4",
     "typescript": "^3.4.5"
   }
 }
